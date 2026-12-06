@@ -21,18 +21,18 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your starting three titles: TODO
-- Observed starting `.length` and index `0` value: TODO
-- Fourth title added with `.push()` and observed new length: TODO
-- Explain how an array string becomes a DOM list item: TODO
-- Explain why the clear operation is before the loop: TODO
-- Repeat-render observation and any issue/repair: TODO
+- Your starting three titles: "The Clockwork Garden", Echoes of Starlight", and Midnight at Harbor View".
+- Observed starting `.length` and index `0` value: Starting .length was 3 and titles[0] was "The Clockwork Garden".
+- Fourth title added with `.push()` and observed new length: Added "Whispers in the Library" with titles.push(), and the new .length was 4.
+- Explain how an array string becomes a DOM list item: Inside renderTitles, a for ...of loop creates a < with document.createElement("li"), sets li.textContent=title, and adds it to #title-list using listElement.append(li).
+- Explain why the clear operation is before the loop: Placing listElement.replaceChildren() before the loop empties any existing < elements once per render; if it were inside the loop, it would erase each item right after adding it.
+- Repeat-render observation and any issue/repair: Calling renderTitles(titles)twice kept exactly 4 rows on screen with no duplicates, and no issues or repairs were needed.
 
 ## Ready for review
 
-- [ ] Required behavior works in this day's own page.
-- [ ] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
-- [ ] These explanations match your own element/function names and data.
-- [ ] Intended changes are committed, pushed, and visible in your public repository.
+- [X] Required behavior works in this day's own page.
+- [X] [TESTS.md](TESTS.md) contains actual observations, not prefilled claims.
+- [X] These explanations match your own element/function names and data.
+- [X] Intended changes are committed, pushed, and visible in your public repository.
 
 [Back to root README](../../README.md). Submit only the root public repository URL to Moodle Assignment 1; do not submit a day-folder or live URL. Submit the same root URL separately to Assignment 2. See the complete assignment in the Week 6 student pack for the rubric.
