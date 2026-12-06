@@ -1,3 +1,20 @@
-/* Day 28 TODO: add readable spacing, wrapping, and responsive layout. */
-/* TODO: give keyboard focus a clearly visible style. */
-/* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+body {
+  font-family: sans-serif;
+  max-width: 550px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+a:focus-visible {
+  outline: 3px solid blue;
+}flow to disguise layout issues. */
