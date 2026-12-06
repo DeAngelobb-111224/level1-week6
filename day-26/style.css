@@ -1,0 +1,24 @@
+
+body {
+  font-family: sans-serif;
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  overflow-wrap: break-word;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input, button {
+  padding: 0.5rem;
+  font-size: 1rem;
+  max-width: 100%;
+}
+
+input:focus-visible, button:focus-visible, a:focus-visible {
+  outline: 3px solid blue;
+}
