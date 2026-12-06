@@ -24,7 +24,7 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 - Your starting three titles: "The Clockwork Garden", Echoes of Starlight", and Midnight at Harbor View".
 - Observed starting `.length` and index `0` value: Starting .length was 3 and titles[0] was "The Clockwork Garden".
 - Fourth title added with `.push()` and observed new length: Added "Whispers in the Library" with titles.push(), and the new .length was 4.
-- Explain how an array string becomes a DOM list item: Inside renderTitles, a for ...of loop creates a < with document.createElement("li"), sets li.textContent=title, and adds it to #title-list using listElement.append(li).
+- Explain how an array string becomes a DOM list item: Inside renderTitles, a for ...of loop creates a <with document.createElement("li"), sets li.textContent=title, and adds it to #title-list using listElement.append(li).
 - Explain why the clear operation is before the loop: Placing listElement.replaceChildren() before the loop empties any existing < elements once per render; if it were inside the loop, it would erase each item right after adding it.
 - Repeat-render observation and any issue/repair: Calling renderTitles(titles)twice kept exactly 4 rows on screen with no duplicates, and no issues or repairs were needed.
 
