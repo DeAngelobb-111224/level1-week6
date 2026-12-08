@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 29 - Find Matching Activity Objects</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Day 29: Activity Finder</h1>
+  </header>
+
+  <main>
+    <form id="search-form">
+      <label for="search-input">Search activities by title</label>
+      <div class="search-controls">
+        <input type="text" id="search-input" name="query" placeholder="e.g., Ridge, Trail, or Kayak">
+        <button type="submit">Search</button>
+      </div>
+    </form>
+
+    <p id="status-message" role="status" aria-live="polite"></p>
+
+    <ul id="results-list"></ul>
+  </main>
+
+  <footer>
+    <p><a href="../index.html">Back to daily exercises</a></p>
+  </footer>
+</body>
+</html>
