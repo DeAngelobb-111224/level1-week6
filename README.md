@@ -4,9 +4,9 @@ This starter is intentionally incomplete. Replace TODOs with your own work and a
 
 **Due:** Sunday, December 6, 2026, 10:59 p.m. CST (America/Tegucigalpa).
 
-**Student repository:** TODO: `https://github.com/YOUR-USERNAME/level1-week6`
+**Student repository:** `https://github.com/DeAngelobb-111224/level1-week6`
 
-**Live mini-project:** TODO: `https://YOUR-USERNAME.github.io/level1-week6/mini-project/`
+**Live mini-project:** `https://DeAngelobb-111224.github.io/level1-week6/mini-project/`
 
 ## Start here
 
@@ -18,11 +18,11 @@ This starter is intentionally incomplete. Replace TODOs with your own work and a
 
 ## Assignment 1 — daily exercises, 5 points total
 
-- [Day 26 — form input and feedback](daily-exercises/day-24/README.md)
-- [Day 27 — arrays and DOM lists](daily-exercises/day-25/README.md)
-- [Day 28 — objects and reusable rendering](daily-exercises/day-26/README.md)
-- [Day 29 — title search](daily-exercises/day-27/README.md)
-- [Day 30 — regression and repository review](daily-exercises/day-28/README.md)
+- [Day 26 — form input and feedback](day-26/README.md)
+- [Day 27 — arrays and DOM lists](day-27/README.md)
+- [Day 28 — objects and reusable rendering](day-28/README.md)
+- [Day 29 — title search](day-29/README.md)
+- [Day 30 — regression and repository review](day-30/README.md)
 
 Days 26–29 each have their own browser page. Day 30 reviews Day 29 and has no duplicate app. Each day earns up to 1 point for its own code/notes/testing or workflow evidence.
 
@@ -39,7 +39,7 @@ Open [the landing page](index.html) from Finder/File Explorer in your browser. F
 Publish **your student repository** using GitHub Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The root `index.html` links to `mini-project/`; that folder's `index.html` is the app.
 
 - Actual live mini-project URL: TODO
-- Deployment source: TODO: verify `main`, `/ (root)`
+- Deployment source:  **`main`**, **`/ (root)`**
 - Source-code commit tested on Pages (hash or commit URL): TODO
 - Date of deployed checks: TODO
 - Deployed observations are recorded in: [mini-project/TESTS.md](mini-project/TESTS.md)
@@ -49,7 +49,7 @@ A successful push is not a successful deployment. Test the actual live mini-proj
 
 ## Your short explanation
 
-TODO: Explain the two assignment folders and one important Week 6 skill in your own words. State remaining issues honestly or write “no known remaining issue” after testing.
+The daily exercise folders ( day-26 through day-30 ) hold the progressive Assignment 1 practice tasks for browser forms, arrays, objects, DOM rendering, and search filtering, while mini-project/ holds the standalone Assignment 2 workshop finder application. An important Week 6 skill I practiced was trimming user input and re-rendering clean DOM lists dynamically without reloading the page. Remaining issue: the mini-project/ application and its deployed test record ( mini-project/TESTS.md ) still need to be completed for Assignment 2.
 
 ## Moodle submission
 
