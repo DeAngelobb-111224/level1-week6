@@ -3,15 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Workshop finder — incomplete starter</title>
+  <title>Retro Arcade Repair Workshop Finder</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header><h1>TODO: your fictional workshop finder</h1></header>
+  <header><h1>Retro Arcade Repair Workshop Finder</h1></header>
   <main>
-    <p>Incomplete starter. Follow this folder's README to plan, build, test, and publish your own app.</p>
-    <!-- TODO: labeled search form, result container, polite status, and useful instructions. -->
+    <p>Search hands-on vintage gaming workshops by title. Submit an empty search to show all workshops.</p>
+  <form id="search-form">
+      <label for="search-input">Workshop title</label>
+      <div class="search-controls">
+        <input type="text" id="search-input" name="query" placeholder="e.g., Repair, Soldering...">
+        <button type="submit">Search</button>
+      </div>
+    </form>
+
+    <p id="status-message" role="status" aria-live="polite"></p>
+
+    <section id="results-container" aria-label="Workshop results"></section>
   </main>
   <footer><p><a href="../index.html">Back to Week 6</a></p></footer>
 </body>

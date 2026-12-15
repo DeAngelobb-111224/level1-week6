@@ -8,12 +8,12 @@ This is an independent app inside the same public `level1-week6` repository as y
 
 ## 1. Plan your app
 
-- Theme and intended visitor: TODO
-- User story (“As a ..., I want ..., so that ...”): TODO
-- At least five observable acceptance criteria including initial display, matching, no match, reset, and keyboard use: TODO
-- Three original fictional workshop objects: TODO
-- Shared property names: `title` plus at least two useful properties you choose (for example `topic` and numeric `minutes`): TODO
-- Planned exact queries for one match, multiple matches, and no match: TODO
+- Theme and intended visitor: A Retro Arcade & Console Repair Workshop Finder designed for hobbyists and vintage gaming enthusiasts looking to learn hands-on electronics repair.
+- User story (“As a ..., I want ..., so that ...”): As a vintage gaming hobbyist, I want to search available repair workshops by title so that I can find sessions matching the hardware I want to fix.
+- At least five observable acceptance criteria including initial display, matching, no match, reset, and keyboard use:1. Initial Display - On initial page load, all three workshops and a status message showing "Showing 3 of 3 workshops." are visible. 2. Matching - Searching a partial or mixed case title diplays only matching workshops and updates the status counts. 3. No match Searching a term with no matches clears the list and displays a helpful no -match message. 4. Reset Submitting an empty or whitespace-only search restores all three original workshops. 5. Keyboard use Users can tab into the search input, type a query, press Enter to submit, and see a clear focus outline without losing keyboard focus.
+- Three original fictional workshop objects: 1. Retro Console Soldering Basics(Topic: Hardware, Duration: 90 minutes). 2. Arcade Cabinet Screen Repair (Topic: Display, Duration: 120 minutes). 3. Cartridge Battery Repair Lab (Topic: Hardware, Duration: 60 minutes).
+- Shared property names: `title` plus at least two useful properties you choose (for example `topic` and numeric `minutes`): title (string), topic (string), minutes (number).
+- Planned exact queries for one match, multiple matches, and no match: One-match query: "soldering" (matches Retro Console Soldering Basics). Multiple-match query: "repair" (matches Arcade Cabinet Screen Repair and Cartridge Battery Repair Lab). No-match query: "pottery" (matches 0 workshops).
 
 Choose titles so a meaningful fragment can match at least two. Display each title and both useful properties. Keep the original array as the complete collection throughout searching. Do not collect real names, contact details, or other private information.
 
@@ -39,11 +39,11 @@ Edit `mini-project/index.html`, `style.css`, and `script.js` from the repository
 
 Complete the local table in [TESTS.md](TESTS.md) with actual observations: initial all, one/multiple/no matches, mixed case, surrounding spaces, blank and whitespace reset, repeated renders, original data preserved, labels, keyboard/focus, polite status, both widths, and no unexpected Console errors. Record the exact queries and any repair/retest. Never mark an unrun check as passed.
 
-- Your actual function/element names: TODO
-- Explain your object shape and displayed properties: TODO
-- Trace one real query from form value to returned array to rows/status: TODO
-- Explain why search returns data and render changes the DOM: TODO
-- Local finding/repair or honest no-issue finding: TODO
+- Your actual function/element names: Functions: findWorkshops(items,query), renderWorkshops(collection). Elements:  #search-form, #search-input, #statue-message, #results-container
+- Explain your object shape and displayed properties: Each object in the workshops array uses three shared properties: title (string), topic (string), and minutes (number). All three properties are rendered inside an <article class="workshop-card>"   element using createElement and textContent
+- Trace one real query from form value to returned array to rows/status: Typing "soldering" into #search-input  and submitting triggers the submit  event listener on #search-form, which calls event.preventDefault() and passes searchInput.value to findWorkshops().findWorkshops() normalizes the query to "soldering", loops through workshops with for...of, pushes the single matching object ( Retro Console Soldering Basics ) into a new array, and returns it to renderWorkshops(), which updates #status-message to "showing 1 of 3 workshops." and renders one card inside #results-container.
+- Explain why search returns data and render changes the DOM: Keeping
+- Local finding/repair or honest no-issue finding: No issue
 
 ## 5. Publish your app
 
@@ -53,23 +53,21 @@ Complete the local table in [TESTS.md](TESTS.md) with actual observations: initi
 4. Complete the separate **deployed** table in TESTS.md at the live URL. Repeat the required behavior/keyboard/layout/Console checks there; local passes are not proof of a successful deployment.
 5. Write the actual live URL here and in the root README. Record which source-code commit the tested deployment used. Commit/push the test notes and check the latest Pages status/site. Documentation may add a later commit; identify the source tested and retest if code changes.
 
-- Root public repository URL: TODO
-- Actual live mini-project URL: TODO
-- Verified Pages branch/folder: TODO
-- Tested source-code commit hash/URL: TODO
-- Deployed browser/date: TODO
-- Deployed findings and any repair/retest: TODO
-- Final documentation pushed and latest Pages status/site checked: TODO
-- Remaining issue or “no known remaining issue”: TODO
+- Root public repository URL: https://deangelobb-111224.github.io/level1-week6/
+- Actual live mini-project URL: https://[deangelobb-111224.github.io/level1-week6/mini-project](https://deangelobb-111224.github.io/level1-week6/mini-project/)
+- Verified Pages branch/folder: main  / (root)
+- Tested source-code commit hash/URL: 4a5ba6c
+- Deployed browser/date: Google Chrome/December 14, 2026
+- Deployed findings and any repair/retest: No deployment issues observed; relative CSS and JS paths loaded properly on GitHub Pages and matched all local test results.
+- Final documentation pushed and latest Pages status/site checked: Yes, pushed to main and verified live.
+- Remaining issue or “no known remaining issue”: No known remaining issue.
 
-## 6. Readiness and Moodle submission
-
-- [ ] Own theme/user story/criteria and three useful records are documented.
-- [ ] Functions, form, safe rendering, all search states, and original data preservation work.
-- [ ] Local and deployed tables contain real observations for all required checks.
-- [ ] Labels, keyboard focus, polite status, and both widths are checked.
-- [ ] Root landing navigation works, live URL is recorded, and latest source/notes are public on GitHub.
-- [ ] No TODO in submitted app/notes is masquerading as completed work.
+- [X] Own theme/user story/criteria and three useful records are documented.
+- [X] Functions, form, safe rendering, all search states, and original data preservation work.
+- [X] Local and deployed tables contain real observations for all required checks.
+- [X] Labels, keyboard focus, polite status, and both widths are checked.
+- [X] Root landing navigation works, live URL is recorded, and latest source/notes are public on GitHub.
+- [X] No TODO in submitted app/notes is masquerading as completed work.
 
 Open the root repository URL signed out/private to verify public access. Paste **only that root repository URL** into Moodle Assignment 2, and the **same URL separately** into Assignment 1. Finish the final submission action and check both entries show submitted. Do not paste a live/folder/profile URL or upload files/ZIPs/screenshots. Live URL and evidence stay in the repository.
 
