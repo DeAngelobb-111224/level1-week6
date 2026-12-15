@@ -56,7 +56,7 @@ Complete the local table in [TESTS.md](TESTS.md) with actual observations: initi
 - Root public repository URL: https://deangelobb-111224.github.io/level1-week6/
 - Actual live mini-project URL: https://[deangelobb-111224.github.io/level1-week6/mini-project](https://deangelobb-111224.github.io/level1-week6/mini-project/)
 - Verified Pages branch/folder: main  / (root)
-- Tested source-code commit hash/URL: 4a5ba6c
+- Tested source-code commit hash/URL: 065542f
 - Deployed browser/date: Google Chrome/December 14, 2026
 - Deployed findings and any repair/retest: No deployment issues observed; relative CSS and JS paths loaded properly on GitHub Pages and matched all local test results.
 - Final documentation pushed and latest Pages status/site checked: Yes, pushed to main and verified live.
